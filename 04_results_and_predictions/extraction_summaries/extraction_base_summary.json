@@ -1,0 +1,95 @@
+{
+  "params": 102310592,
+  "d_model": 832,
+  "n_layers": 12,
+  "symbols": {
+    "BTCUSDT": {
+      "5m": {
+        "n_windows": 21648,
+        "lookback": 256,
+        "elapsed_sec": 226.79,
+        "windows_per_sec": 95.5
+      },
+      "15m": {
+        "n_windows": 21648,
+        "lookback": 128,
+        "elapsed_sec": 86.81,
+        "windows_per_sec": 249.4
+      },
+      "30m": {
+        "n_windows": 21648,
+        "lookback": 128,
+        "elapsed_sec": 87.62,
+        "windows_per_sec": 247.1
+      },
+      "1h": {
+        "n_windows": 21648,
+        "lookback": 128,
+        "elapsed_sec": 88.32,
+        "windows_per_sec": 245.1
+      },
+      "2h": {
+        "n_windows": 21648,
+        "lookback": 96,
+        "elapsed_sec": 64.18,
+        "windows_per_sec": 337.3
+      },
+      "4h": {
+        "n_windows": 21648,
+        "lookback": 96,
+        "elapsed_sec": 65.83,
+        "windows_per_sec": 328.9
+      },
+      "1d": {
+        "n_windows": 21648,
+        "lookback": 90,
+        "elapsed_sec": 62.15,
+        "windows_per_sec": 348.3
+      }
+    },
+    "ETHUSDT": {
+      "5m": {
+        "n_windows": 21648,
+        "lookback": 256,
+        "elapsed_sec": 207.84,
+        "windows_per_sec": 104.2
+      },
+      "15m": {
+        "n_windows": 21648,
+        "lookback": 128,
+        "elapsed_sec": 88.87,
+        "windows_per_sec": 243.6
+      },
+      "30m": {
+        "n_windows": 21648,
+        "lookback": 128,
+        "elapsed_sec": 89.48,
+        "windows_per_sec": 241.9
+      },
+      "1h": {
+        "n_windows": 21648,
+        "lookback": 128,
+        "elapsed_sec": 196.07,
+        "windows_per_sec": 110.4
+      },
+      "2h": {
+        "n_windows": 21648,
+        "lookback": 96,
+        "elapsed_sec": 64.1,
+        "windows_per_sec": 337.7
+      },
+      "4h": {
+        "n_windows": 21648,
+        "lookback": 96,
+        "elapsed_sec": 65.94,
+        "windows_per_sec": 328.3
+      },
+      "1d": {
+        "n_windows": 21648,
+        "lookback": 90,
+        "elapsed_sec": 63.29,
+        "windows_per_sec": 342.1
+      }
+    }
+  }
+}

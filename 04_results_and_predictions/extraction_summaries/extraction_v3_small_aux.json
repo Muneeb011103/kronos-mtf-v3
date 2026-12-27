@@ -1,0 +1,90 @@
+{
+  "BTCUSDT": {
+    "5m": {
+      "n_windows": 21648,
+      "lookback": 256,
+      "elapsed_sec": 42.69,
+      "windows_per_sec": 507.1
+    },
+    "15m": {
+      "n_windows": 21648,
+      "lookback": 128,
+      "elapsed_sec": 22.1,
+      "windows_per_sec": 979.4
+    },
+    "30m": {
+      "n_windows": 21648,
+      "lookback": 128,
+      "elapsed_sec": 23.41,
+      "windows_per_sec": 924.9
+    },
+    "1h": {
+      "n_windows": 21648,
+      "lookback": 128,
+      "elapsed_sec": 26.17,
+      "windows_per_sec": 827.1
+    },
+    "2h": {
+      "n_windows": 21648,
+      "lookback": 96,
+      "elapsed_sec": 17.3,
+      "windows_per_sec": 1251.0
+    },
+    "4h": {
+      "n_windows": 21648,
+      "lookback": 96,
+      "elapsed_sec": 17.29,
+      "windows_per_sec": 1252.1
+    },
+    "1d": {
+      "n_windows": 21648,
+      "lookback": 90,
+      "elapsed_sec": 17.07,
+      "windows_per_sec": 1267.9
+    }
+  },
+  "ETHUSDT": {
+    "5m": {
+      "n_windows": 21648,
+      "lookback": 256,
+      "elapsed_sec": 46.98,
+      "windows_per_sec": 460.8
+    },
+    "15m": {
+      "n_windows": 21648,
+      "lookback": 128,
+      "elapsed_sec": 30.14,
+      "windows_per_sec": 718.2
+    },
+    "30m": {
+      "n_windows": 21648,
+      "lookback": 128,
+      "elapsed_sec": 27.09,
+      "windows_per_sec": 799.2
+    },
+    "1h": {
+      "n_windows": 21648,
+      "lookback": 128,
+      "elapsed_sec": 26.92,
+      "windows_per_sec": 804.3
+    },
+    "2h": {
+      "n_windows": 21648,
+      "lookback": 96,
+      "elapsed_sec": 28.47,
+      "windows_per_sec": 760.4
+    },
+    "4h": {
+      "n_windows": 21648,
+      "lookback": 96,
+      "elapsed_sec": 28.14,
+      "windows_per_sec": 769.2
+    },
+    "1d": {
+      "n_windows": 21648,
+      "lookback": 90,
+      "elapsed_sec": 31.42,
+      "windows_per_sec": 688.9
+    }
+  }
+}

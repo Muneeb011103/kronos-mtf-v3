@@ -1,0 +1,2431 @@
+{
+  "v1_baselines": {
+    "E1_original_kronos": {
+      "avg_da": 51.61713811445246,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 52.38681860178627,
+          "right": 1701,
+          "n_nz": 3247,
+          "ic": 0.03564509452944779,
+          "da_lag5m": 51.12411456729289,
+          "pred_up_pct": 42.870341854019095,
+          "gross_0bps_pct": -22.246478248777237
+        },
+        "ETHUSDT": {
+          "da": 50.847457627118644,
+          "right": 1650,
+          "n_nz": 3245,
+          "ic": 0.006759424626564357,
+          "da_lag5m": 50.400492914356136,
+          "pred_up_pct": 42.34206471494607,
+          "gross_0bps_pct": -59.521574247708095
+        }
+      }
+    },
+    "E1b_original_kronos_ohlc_only": {
+      "avg_da": 51.26302197643149,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.49368647982753,
+          "right": 1672,
+          "n_nz": 3247,
+          "ic": 0.04465033358083052,
+          "da_lag5m": 51.709270095472746,
+          "pred_up_pct": 46.53526331998768,
+          "gross_0bps_pct": -7.99469414413625
+        },
+        "ETHUSDT": {
+          "da": 51.03235747303544,
+          "right": 1656,
+          "n_nz": 3245,
+          "ic": 0.01992889157950426,
+          "da_lag5m": 51.13986444855206,
+          "pred_up_pct": 46.28659476117104,
+          "gross_0bps_pct": -37.6641832937277
+        }
+      }
+    },
+    "E2_corrected_kronos": {
+      "avg_da": 50.78534505953819,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.55528179858331,
+          "right": 1674,
+          "n_nz": 3247,
+          "ic": 0.053093302852765444,
+          "da_lag5m": 51.15491222667077,
+          "pred_up_pct": 42.65475823837389,
+          "gross_0bps_pct": -7.214097759440907
+        },
+        "ETHUSDT": {
+          "da": 50.015408320493066,
+          "right": 1623,
+          "n_nz": 3245,
+          "ic": 0.0051760477991386385,
+          "da_lag5m": 49.969192852741834,
+          "pred_up_pct": 42.865947611710325,
+          "gross_0bps_pct": -38.34210795881429
+        }
+      }
+    },
+    "E5_mtf_adaptive": {
+      "avg_da": 49.5072991401806,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 48.81429011395134,
+          "right": 1585,
+          "n_nz": 3247,
+          "ic": 0.009940622118918743,
+          "da_lag5m": 48.136741607637816,
+          "pred_up_pct": 80.6282722513089,
+          "gross_0bps_pct": -35.672542606768346
+        },
+        "ETHUSDT": {
+          "da": 50.20030816640986,
+          "right": 1629,
+          "n_nz": 3245,
+          "ic": -0.0012353314924147857,
+          "da_lag5m": 50.58533579790512,
+          "pred_up_pct": 55.0693374422188,
+          "gross_0bps_pct": 65.85603091222308
+        }
+      }
+    },
+    "E5b_mtf_adaptive_joint": {
+      "avg_da": 50.615815570897965,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.67847243609486,
+          "right": 1678,
+          "n_nz": 3247,
+          "ic": 0.016195011355183916,
+          "da_lag5m": 51.52448413920542,
+          "pred_up_pct": 36.926393594086846,
+          "gross_0bps_pct": 17.639912247433152
+        },
+        "ETHUSDT": {
+          "da": 49.55315870570108,
+          "right": 1608,
+          "n_nz": 3245,
+          "ic": -0.0014401658141375187,
+          "da_lag5m": 49.78434996919285,
+          "pred_up_pct": 70.50847457627118,
+          "gross_0bps_pct": -16.945749142082466
+        }
+      }
+    }
+  },
+  "v2_models": {
+    "V2_A_old4TF_logreg_sep": {
+      "avg_da": 51.23225278946596,
+      "avg_ic": 0.020257647481362977,
+      "avg_da_lag5m": 51.47064041863564,
+      "avg_allin_0bps_pct": -31.94929777858573,
+      "avg_top20_da": 51.887519260400616,
+      "avg_top20_0bps_pct": -23.092464570384752,
+      "avg_top20_5bps_pct": -47.59738592673055,
+      "avg_top20_15bps_pct": -75.68509947116073,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.33969818293809,
+          "right": 1667,
+          "n_nz": 3247,
+          "ic": 0.030047715709614176,
+          "da_lag5m": 52.602402217431475,
+          "ic_lag5m": 0.04560918548821338,
+          "pred_up_pct": 56.54450261780105,
+          "p_vs_50": 0.131225706307212,
+          "p_vs_always_down": 0.7387573667086709,
+          "mcnemar_vs_E1": {
+            "a_only_right": 645,
+            "b_only_right": 679,
+            "net_gain_hrs": -34,
+            "p_value": 0.3644534245136713
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 661,
+            "b_only_right": 668,
+            "net_gain_hrs": -7,
+            "p_value": 0.8692789956595178
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.3396981829381,
+            "cum_ret_pct": -13.407914251220232,
+            "pf_hourly": 0.981990615593456,
+            "sharpe": -0.5032724760186292,
+            "turnover": 1853.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.3396981829381,
+            "cum_ret_pct": -65.73095659956117,
+            "pf_hourly": 0.824305239529372,
+            "sharpe": -5.377195744017349,
+            "turnover": 1853.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.3396981829381,
+            "cum_ret_pct": -94.64771181229084,
+            "pf_hourly": 0.6013810473104062,
+            "sharpe": -14.745657855586796,
+            "turnover": 1853.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 50.0,
+            "cum_ret_pct": -26.452387320662275,
+            "pf_hourly": 0.8011093283838713,
+            "sharpe": -2.5762123041498066,
+            "turnover": 770.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 50.0,
+            "cum_ret_pct": -49.96628250950531,
+            "pf_hourly": 0.6901945283212055,
+            "sharpe": -5.9665508682308745,
+            "turnover": 770.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 50.0,
+            "cum_ret_pct": -76.85812613087127,
+            "pf_hourly": 0.5203705743607722,
+            "sharpe": -12.491724519592111,
+            "turnover": 770.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.124807395993834,
+          "right": 1659,
+          "n_nz": 3245,
+          "ic": 0.010467579253111777,
+          "da_lag5m": 50.3388786198398,
+          "ic_lag5m": 0.018278210024429854,
+          "pred_up_pct": 62.835130970724194,
+          "p_vs_50": 0.20624597558582403,
+          "p_vs_always_down": 0.3521587411086696,
+          "mcnemar_vs_E1": {
+            "a_only_right": 664,
+            "b_only_right": 655,
+            "net_gain_hrs": 9,
+            "p_value": 0.8256663731537198
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 681,
+            "b_only_right": 645,
+            "net_gain_hrs": 36,
+            "p_value": 0.33647340834327816
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.124807395993834,
+            "cum_ret_pct": -50.49068130595123,
+            "pf_hourly": 0.9031143683810845,
+            "sharpe": -2.8226538805469263,
+            "turnover": 1607.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.124807395993834,
+            "cum_ret_pct": -77.84288689779152,
+            "pf_hourly": 0.794401898634156,
+            "sharpe": -6.387632856674342,
+            "turnover": 1607.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.124807395993834,
+            "cum_ret_pct": -95.57293419860396,
+            "pf_hourly": 0.6264748987020768,
+            "sharpe": -13.310098124202723,
+            "turnover": 1607.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.77503852080123,
+            "cum_ret_pct": -19.73254182010723,
+            "pf_hourly": 0.8733541909212543,
+            "sharpe": -1.7903824829302533,
+            "turnover": 764.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.77503852080123,
+            "cum_ret_pct": -45.22848934395579,
+            "pf_hourly": 0.7670542215180438,
+            "sharpe": -5.148870899808153,
+            "turnover": 764.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.77503852080123,
+            "cum_ret_pct": -74.51207281145018,
+            "pf_hourly": 0.5938747724516532,
+            "sharpe": -11.642291260470088,
+            "turnover": 764.0
+          }
+        }
+      }
+    },
+    "V2_B_kronos5m_logreg_jt": {
+      "avg_da": 50.70865461682539,
+      "avg_ic": 0.0232043745448091,
+      "avg_da_lag5m": 51.39375063687396,
+      "avg_allin_0bps_pct": -46.919103621714015,
+      "avg_top20_da": 55.547008547008545,
+      "avg_top20_0bps_pct": 0.9550420725191691,
+      "avg_top20_5bps_pct": -37.91996275783159,
+      "avg_top20_15bps_pct": -76.54082144646105,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 50.415768401601476,
+          "right": 1637,
+          "n_nz": 3247,
+          "ic": 0.024618176843003804,
+          "da_lag5m": 51.77086541422852,
+          "ic_lag5m": 0.045369820115021685,
+          "pred_up_pct": 54.019094548814294,
+          "p_vs_50": 0.6481947323627582,
+          "p_vs_always_down": 0.48267516277780187,
+          "mcnemar_vs_E1": {
+            "a_only_right": 542,
+            "b_only_right": 606,
+            "net_gain_hrs": -64,
+            "p_value": 0.06292541685331977
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 543,
+            "b_only_right": 580,
+            "net_gain_hrs": -37,
+            "p_value": 0.28269713760972537
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.41576840160148,
+            "cum_ret_pct": -38.305161890674746,
+            "pf_hourly": 0.9205105685091496,
+            "sharpe": -2.2930982385328473,
+            "turnover": 2191.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.41576840160148,
+            "cum_ret_pct": -79.38614427956786,
+            "pf_hourly": 0.7493832460718646,
+            "sharpe": -8.04519279839922,
+            "turnover": 2191.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.41576840160148,
+            "cum_ret_pct": -97.70623612516076,
+            "pf_hourly": 0.5222908450417871,
+            "sharpe": -19.00423786659583,
+            "turnover": 2191.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.53846153846153,
+            "cum_ret_pct": 7.850904935641356,
+            "pf_hourly": 1.075631274963378,
+            "sharpe": 0.9077735144443477,
+            "turnover": 962.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.53846153846153,
+            "cum_ret_pct": -33.340904811982156,
+            "pf_hourly": 0.8765397097489867,
+            "sharpe": -4.009797328659696,
+            "turnover": 962.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.53846153846153,
+            "cum_ret_pct": -74.55473398928342,
+            "pf_hourly": 0.5899317042080047,
+            "sharpe": -13.435578281722725,
+            "turnover": 962.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.00154083204931,
+          "right": 1655,
+          "n_nz": 3245,
+          "ic": 0.021790572246614397,
+          "da_lag5m": 51.01663585951941,
+          "ic_lag5m": 0.03945891424701894,
+          "pred_up_pct": 54.20647149460709,
+          "p_vs_50": 0.2612224910207716,
+          "p_vs_always_down": 0.4295476136882489,
+          "mcnemar_vs_E1": {
+            "a_only_right": 604,
+            "b_only_right": 599,
+            "net_gain_hrs": 5,
+            "p_value": 0.9081929968335997
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 593,
+            "b_only_right": 561,
+            "net_gain_hrs": 32,
+            "p_value": 0.36148275750796954
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.00154083204931,
+            "cum_ret_pct": -55.53304535275328,
+            "pf_hourly": 0.8876415175923181,
+            "sharpe": -3.3008212809727726,
+            "turnover": 2111.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.00154083204931,
+            "cum_ret_pct": -84.53795918750949,
+            "pf_hourly": 0.7500975313024782,
+            "sharpe": -7.974252068039304,
+            "turnover": 2111.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.00154083204931,
+            "cum_ret_pct": -98.13642787814878,
+            "pf_hourly": 0.5522849525011518,
+            "sharpe": -16.979869716904297,
+            "turnover": 2111.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.55555555555556,
+            "cum_ret_pct": -5.940820790603018,
+            "pf_hourly": 0.9704742541433367,
+            "sharpe": -0.36993954654355893,
+            "turnover": 984.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.55555555555556,
+            "cum_ret_pct": -42.499020703681026,
+            "pf_hourly": 0.8127680775448067,
+            "sharpe": -4.602266245978699,
+            "turnover": 984.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.55555555555556,
+            "cum_ret_pct": -78.5269089036387,
+            "pf_hourly": 0.5721809133000624,
+            "sharpe": -12.837170586373306,
+            "turnover": 984.0
+          }
+        }
+      }
+    },
+    "V2_H_tab_logreg_sep": {
+      "avg_da": 51.6174513109885,
+      "avg_ic": 0.019888266535725948,
+      "avg_da_lag5m": 52.10230079199132,
+      "avg_allin_0bps_pct": -40.13074960656326,
+      "avg_top20_da": 53.350242977361624,
+      "avg_top20_0bps_pct": -28.40870765251275,
+      "avg_top20_5bps_pct": -54.42306619564346,
+      "avg_top20_15bps_pct": -81.52988446529275,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.37049584231598,
+          "right": 1668,
+          "n_nz": 3247,
+          "ic": 0.011924938549236309,
+          "da_lag5m": 51.86325839236218,
+          "ic_lag5m": 0.024801907363925714,
+          "pred_up_pct": 53.55712965814598,
+          "p_vs_50": 0.12249389506970836,
+          "p_vs_always_down": 0.7124223188618075,
+          "mcnemar_vs_E1": {
+            "a_only_right": 634,
+            "b_only_right": 667,
+            "net_gain_hrs": -33,
+            "p_value": 0.37498899793807405
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 623,
+            "b_only_right": 629,
+            "net_gain_hrs": -6,
+            "p_value": 0.8876336398001785
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.37049584231599,
+            "cum_ret_pct": -31.08395200930474,
+            "pf_hourly": 0.9401556835723469,
+            "sharpe": -1.7086705601305834,
+            "turnover": 2235.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.37049584231599,
+            "cum_ret_pct": -77.47230525679497,
+            "pf_hourly": 0.7617166121158578,
+            "sharpe": -7.58266652859392,
+            "turnover": 2235.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.37049584231599,
+            "cum_ret_pct": -97.60089233883834,
+            "pf_hourly": 0.5251122956431254,
+            "sharpe": -18.803119925433556,
+            "turnover": 2235.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 51.38461538461539,
+            "cum_ret_pct": -30.563110132590754,
+            "pf_hourly": 0.766201916320823,
+            "sharpe": -3.1615375008857916,
+            "turnover": 874.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 51.38461538461539,
+            "cum_ret_pct": -55.1555400128387,
+            "pf_hourly": 0.6454942262369364,
+            "sharpe": -7.100420357092606,
+            "turnover": 874.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 51.38461538461539,
+            "cum_ret_pct": -81.3078737680186,
+            "pf_hourly": 0.46372559159075166,
+            "sharpe": -14.674847567282068,
+            "turnover": 874.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.86440677966102,
+          "right": 1683,
+          "n_nz": 3245,
+          "ic": 0.027851594522215587,
+          "da_lag5m": 52.34134319162046,
+          "ic_lag5m": 0.046547989864931326,
+          "pred_up_pct": 49.645608628659474,
+          "p_vs_50": 0.03513957275908584,
+          "p_vs_always_down": 0.07338437502776549,
+          "mcnemar_vs_E1": {
+            "a_only_right": 619,
+            "b_only_right": 586,
+            "net_gain_hrs": 33,
+            "p_value": 0.35661606964710096
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 615,
+            "b_only_right": 555,
+            "net_gain_hrs": 60,
+            "p_value": 0.08450520998804369
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.864406779661024,
+            "cum_ret_pct": -49.17754720382179,
+            "pf_hourly": 0.9069414129606904,
+            "sharpe": -2.7056163511121065,
+            "turnover": 2287.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.864406779661024,
+            "cum_ret_pct": -83.81924968469242,
+            "pf_hourly": 0.7559562227916079,
+            "sharpe": -7.7615450076936225,
+            "turnover": 2287.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.864406779661024,
+            "cum_ret_pct": -98.36548087887545,
+            "pf_hourly": 0.5430792840171478,
+            "sharpe": -17.476373098694104,
+            "turnover": 2287.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.31587057010786,
+            "cum_ret_pct": -26.254305172434744,
+            "pf_hourly": 0.8102233849454188,
+            "sharpe": -2.3688079863425386,
+            "turnover": 930.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.31587057010786,
+            "cum_ret_pct": -53.69059237844821,
+            "pf_hourly": 0.6737581470543306,
+            "sharpe": -6.20885014721299,
+            "turnover": 930.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.31587057010786,
+            "cum_ret_pct": -81.7518951625669,
+            "pf_hourly": 0.4689925040658602,
+            "sharpe": -13.603801079680352,
+            "turnover": 930.0
+          }
+        }
+      }
+    },
+    "V2_H_tab_logreg_jt": {
+      "avg_da": 51.13985032052818,
+      "avg_ic": 0.017750329336722645,
+      "avg_da_lag5m": 52.53350597480285,
+      "avg_allin_0bps_pct": -47.48004421378701,
+      "avg_top20_da": 55.08618233618234,
+      "avg_top20_0bps_pct": -21.64846619735293,
+      "avg_top20_5bps_pct": -51.52514221468175,
+      "avg_top20_15bps_pct": -81.45760396963993,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.18570988604866,
+          "right": 1662,
+          "n_nz": 3247,
+          "ic": 0.014030787014084074,
+          "da_lag5m": 52.47921157991993,
+          "ic_lag5m": 0.03243170634810922,
+          "pred_up_pct": 54.973821989528794,
+          "p_vs_50": 0.18227906240146577,
+          "p_vs_always_down": 0.8744780474426549,
+          "mcnemar_vs_E1": {
+            "a_only_right": 591,
+            "b_only_right": 630,
+            "net_gain_hrs": -39,
+            "p_value": 0.27681381552787276
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 595,
+            "b_only_right": 607,
+            "net_gain_hrs": -12,
+            "p_value": 0.7510474256388525
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.185709886048656,
+            "cum_ret_pct": -45.64878381475614,
+            "pf_hourly": 0.8984941933516521,
+            "sharpe": -2.9627758155305792,
+            "turnover": 2307.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.185709886048656,
+            "cum_ret_pct": -82.86286130911313,
+            "pf_hourly": 0.7228030454500127,
+            "sharpe": -9.026778988452081,
+            "turnover": 2307.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.185709886048656,
+            "cum_ret_pct": -98.30218867259521,
+            "pf_hourly": 0.494917518404764,
+            "sharpe": -20.58696846355782,
+            "turnover": 2307.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.15384615384615,
+            "cum_ret_pct": -20.927129889093354,
+            "pf_hourly": 0.8403945621383101,
+            "sharpe": -2.087616615492176,
+            "turnover": 950.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.15384615384615,
+            "cum_ret_pct": -50.833224280483314,
+            "pf_hourly": 0.6906567924289366,
+            "sharpe": -6.584499171427074,
+            "turnover": 950.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.15384615384615,
+            "cum_ret_pct": -81.00477638230082,
+            "pf_hourly": 0.4700134666496094,
+            "sharpe": -15.252969559752998,
+            "turnover": 950.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.0939907550077,
+          "right": 1658,
+          "n_nz": 3245,
+          "ic": 0.02146987165936122,
+          "da_lag5m": 52.587800369685766,
+          "ic_lag5m": 0.04133784172411162,
+          "pred_up_pct": 52.758089368258865,
+          "p_vs_50": 0.21913070315053743,
+          "p_vs_always_down": 0.37062732613575416,
+          "mcnemar_vs_E1": {
+            "a_only_right": 608,
+            "b_only_right": 600,
+            "net_gain_hrs": 8,
+            "p_value": 0.8403943988486411
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 601,
+            "b_only_right": 566,
+            "net_gain_hrs": 35,
+            "p_value": 0.31960245899511874
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.0939907550077,
+            "cum_ret_pct": -49.31130461281788,
+            "pf_hourly": 0.9065537424012768,
+            "sharpe": -2.7174500030251796,
+            "turnover": 2321.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.0939907550077,
+            "cum_ret_pct": -84.13238156680728,
+            "pf_hourly": 0.7537043707851043,
+            "sharpe": -7.854443673941396,
+            "turnover": 2321.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.0939907550077,
+            "cum_ret_pct": -98.45048295026945,
+            "pf_hourly": 0.5380352128332069,
+            "sharpe": -17.74409734656495,
+            "turnover": 2321.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 56.018518518518526,
+            "cum_ret_pct": -22.369802505612512,
+            "pf_hourly": 0.8457418646148243,
+            "sharpe": -1.9388092623443487,
+            "turnover": 970.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 56.018518518518526,
+            "cum_ret_pct": -52.21706014888019,
+            "pf_hourly": 0.7027422793092951,
+            "sharpe": -5.938028814670035,
+            "turnover": 970.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 56.018518518518526,
+            "cum_ret_pct": -81.91043155697906,
+            "pf_hourly": 0.48780363913236124,
+            "sharpe": -13.635406448055672,
+            "turnover": 970.0
+          }
+        }
+      }
+    },
+    "V2_B6_k514_tab_lr_jt": {
+      "avg_da": 50.70864512602127,
+      "avg_ic": 0.024679073285178193,
+      "avg_da_lag5m": 51.393764868694376,
+      "avg_allin_0bps_pct": -24.985326551884324,
+      "avg_top20_da": 53.73308047884319,
+      "avg_top20_0bps_pct": -11.1140578468368,
+      "avg_top20_5bps_pct": -43.085067493993364,
+      "avg_top20_15bps_pct": -76.67499106616353,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 50.446566060979364,
+          "right": 1638,
+          "n_nz": 3247,
+          "ic": 0.030095302923600478,
+          "da_lag5m": 51.67847243609486,
+          "ic_lag5m": 0.05151582440551031,
+          "pred_up_pct": 55.404989220819225,
+          "p_vs_50": 0.6231649469721655,
+          "p_vs_always_down": 0.5048326006572688,
+          "mcnemar_vs_E1": {
+            "a_only_right": 612,
+            "b_only_right": 675,
+            "net_gain_hrs": -63,
+            "p_value": 0.08390651929527582
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 616,
+            "b_only_right": 652,
+            "net_gain_hrs": -36,
+            "p_value": 0.3256587911664431
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.44656606097937,
+            "cum_ret_pct": -18.50880410138793,
+            "pf_hourly": 0.9706777452728725,
+            "sharpe": -0.8241347291388839,
+            "turnover": 2227.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.44656606097937,
+            "cum_ret_pct": -73.25627405167307,
+            "pf_hourly": 0.7867107655383013,
+            "sharpe": -6.67201978099028,
+            "turnover": 2227.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.44656606097937,
+            "cum_ret_pct": -97.12928786678567,
+            "pf_hourly": 0.5409050727277305,
+            "sharpe": -17.828773105483968,
+            "turnover": 2227.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.46153846153846,
+            "cum_ret_pct": -4.548712521067511,
+            "pf_hourly": 0.9706906996398988,
+            "sharpe": -0.3619839673662564,
+            "turnover": 908.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.46153846153846,
+            "cum_ret_pct": -39.39044445133424,
+            "pf_hourly": 0.793029058117589,
+            "sharpe": -5.123962981553458,
+            "turnover": 908.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.46153846153846,
+            "cum_ret_pct": -75.57932944434076,
+            "pf_hourly": 0.5357569135401932,
+            "sharpe": -14.228559744365239,
+            "turnover": 908.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 50.97072419106318,
+          "right": 1654,
+          "n_nz": 3245,
+          "ic": 0.019262843646755907,
+          "da_lag5m": 51.1090573012939,
+          "ic_lag5m": 0.03713521366197829,
+          "pred_up_pct": 55.963020030816644,
+          "p_vs_50": 0.27642092727066075,
+          "p_vs_always_down": 0.4503357688757382,
+          "mcnemar_vs_E1": {
+            "a_only_right": 667,
+            "b_only_right": 663,
+            "net_gain_hrs": 4,
+            "p_value": 0.934443023670379
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 643,
+            "b_only_right": 612,
+            "net_gain_hrs": 31,
+            "p_value": 0.39709535482237956
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.97072419106318,
+            "cum_ret_pct": -31.461849002380717,
+            "pf_hourly": 0.9515664152277192,
+            "sharpe": -1.3755483536057338,
+            "turnover": 2099.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.97072419106318,
+            "cum_ret_pct": -76.0210317513761,
+            "pf_hourly": 0.8048185371698106,
+            "sharpe": -6.0258182623385235,
+            "turnover": 2099.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.97072419106318,
+            "cum_ret_pct": -97.07412714551924,
+            "pf_hourly": 0.5901960048947454,
+            "sharpe": -15.017269067041264,
+            "turnover": 2099.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.004622496147924,
+            "cum_ret_pct": -17.67940317260609,
+            "pf_hourly": 0.8840971269744704,
+            "sharpe": -1.473759687042142,
+            "turnover": 872.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.004622496147924,
+            "cum_ret_pct": -46.779690536652495,
+            "pf_hourly": 0.7556592569197761,
+            "sharpe": -5.12582024488308,
+            "turnover": 872.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.004622496147924,
+            "cum_ret_pct": -77.77065268798628,
+            "pf_hourly": 0.5545564322811062,
+            "sharpe": -12.213340278132296,
+            "turnover": 872.0
+          }
+        }
+      }
+    },
+    "V2_G_tab_hgb_jt": {
+      "avg_da": 50.97038726751682,
+      "avg_ic": 0.014039663397523642,
+      "avg_da_lag5m": 51.96359747022751,
+      "avg_allin_0bps_pct": -45.7012577327875,
+      "avg_top20_da": 56.240369799691834,
+      "avg_top20_0bps_pct": -12.16978188791819,
+      "avg_top20_5bps_pct": -48.22616403069629,
+      "avg_top20_15bps_pct": -82.02171747965338,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.093316907914996,
+          "right": 1659,
+          "n_nz": 3247,
+          "ic": 0.01976985710587684,
+          "da_lag5m": 52.32522328303049,
+          "ic_lag5m": 0.03674849317481573,
+          "pred_up_pct": 60.117031105635974,
+          "p_vs_50": 0.21927269479561387,
+          "p_vs_always_down": 0.9580046841482172,
+          "mcnemar_vs_E1": {
+            "a_only_right": 614,
+            "b_only_right": 656,
+            "net_gain_hrs": -42,
+            "p_value": 0.24993301013851402
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 626,
+            "b_only_right": 641,
+            "net_gain_hrs": -15,
+            "p_value": 0.6941035341977425
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.093316907914996,
+            "cum_ret_pct": -34.64260779256365,
+            "pf_hourly": 0.9306977336282599,
+            "sharpe": -1.988523844195068,
+            "turnover": 2215.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.093316907914996,
+            "cum_ret_pct": -78.42342305621,
+            "pf_hourly": 0.7554356080875315,
+            "sharpe": -7.801310991599998,
+            "turnover": 2215.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.093316907914996,
+            "cum_ret_pct": -97.6562507191535,
+            "pf_hourly": 0.5240103883742451,
+            "sharpe": -18.868517218476402,
+            "turnover": 2215.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.31587057010786,
+            "cum_ret_pct": -3.968383576100043,
+            "pf_hourly": 0.978394732442641,
+            "sharpe": -0.26683192176335285,
+            "turnover": 1044.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.31587057010786,
+            "cum_ret_pct": -43.030451193578564,
+            "pf_hourly": 0.7835787953766843,
+            "sharpe": -5.442695107571348,
+            "turnover": 1044.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.31587057010786,
+            "cum_ret_pct": -79.96698759917923,
+            "pf_hourly": 0.5102198704940458,
+            "sharpe": -15.371745910871555,
+            "turnover": 1044.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 50.847457627118644,
+          "right": 1650,
+          "n_nz": 3245,
+          "ic": 0.008309469689170443,
+          "da_lag5m": 51.60197165742453,
+          "ic_lag5m": 0.02138744305897992,
+          "pred_up_pct": 59.59938366718027,
+          "p_vs_50": 0.3431550834813032,
+          "p_vs_always_down": 0.5389417047935101,
+          "mcnemar_vs_E1": {
+            "a_only_right": 629,
+            "b_only_right": 629,
+            "net_gain_hrs": 0,
+            "p_value": 1.0
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 628,
+            "b_only_right": 601,
+            "net_gain_hrs": 27,
+            "p_value": 0.4583148204803889
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.847457627118644,
+            "cum_ret_pct": -56.759907673011334,
+            "pf_hourly": 0.8836442568357842,
+            "sharpe": -3.4256690340022895,
+            "turnover": 2211.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.847457627118644,
+            "cum_ret_pct": -85.6979118258741,
+            "pf_hourly": 0.7409417544611253,
+            "sharpe": -8.32245542412616,
+            "turnover": 2211.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.847457627118644,
+            "cum_ret_pct": -98.44051785447118,
+            "pf_hourly": 0.5387362867309904,
+            "sharpe": -17.757962459062338,
+            "turnover": 2211.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 57.16486902927581,
+            "cum_ret_pct": -20.371180199736337,
+            "pf_hourly": 0.8590731917054115,
+            "sharpe": -1.7352575682364908,
+            "turnover": 1072.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 57.16486902927581,
+            "cum_ret_pct": -53.421876867814014,
+            "pf_hourly": 0.6955782210797691,
+            "sharpe": -6.183343742271145,
+            "turnover": 1072.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 57.16486902927581,
+            "cum_ret_pct": -84.07644736012752,
+            "pf_hourly": 0.4539469000843288,
+            "sharpe": -14.766593349224841,
+            "turnover": 1072.0
+          }
+        }
+      }
+    },
+    "V2_C_film_7TF_kronos": {
+      "avg_da": 51.09359688663662,
+      "avg_ic": 0.03203421966366825,
+      "avg_da_lag5m": 51.31663788992579,
+      "avg_allin_0bps_pct": -20.348191432065512,
+      "avg_top20_da": 52.30769230769231,
+      "avg_top20_0bps_pct": -3.5498562543738346,
+      "avg_top20_5bps_pct": -34.57980317692308,
+      "avg_top20_15bps_pct": -69.92017901535768,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.27810286418232,
+          "right": 1665,
+          "n_nz": 3247,
+          "ic": 0.041341761684726266,
+          "da_lag5m": 52.38681860178627,
+          "ic_lag5m": 0.05453589555493865,
+          "pred_up_pct": 55.62057283646443,
+          "p_vs_50": 0.1501281350670826,
+          "p_vs_always_down": 0.7923280757406579,
+          "mcnemar_vs_E1": {
+            "a_only_right": 657,
+            "b_only_right": 693,
+            "net_gain_hrs": -36,
+            "p_value": 0.34080603622356476
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 659,
+            "b_only_right": 668,
+            "net_gain_hrs": -9,
+            "p_value": 0.8261841872311483
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.278102864182316,
+            "cum_ret_pct": -10.895435363919137,
+            "pf_hourly": 0.9873520425526403,
+            "sharpe": -0.35249121364641495,
+            "turnover": 1969.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.278102864182316,
+            "cum_ret_pct": -66.72909147886384,
+            "pf_hourly": 0.8200720368223023,
+            "sharpe": -5.523888489980179,
+            "turnover": 1969.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.278102864182316,
+            "cum_ret_pct": -95.3750408931092,
+            "pf_hourly": 0.5878885827991942,
+            "sharpe": -15.41612513388197,
+            "turnover": 1969.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.0,
+            "cum_ret_pct": -1.480662656342413,
+            "pf_hourly": 0.9978607859374595,
+            "sharpe": -0.02577401778940334,
+            "turnover": 778.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.0,
+            "cum_ret_pct": -33.242296503504484,
+            "pf_hourly": 0.8407945434826688,
+            "sharpe": -4.056181499932457,
+            "turnover": 778.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.0,
+            "cum_ret_pct": -69.3660214778499,
+            "pf_hourly": 0.6034882831024291,
+            "sharpe": -11.768188484590196,
+            "turnover": 778.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 50.90909090909091,
+          "right": 1652,
+          "n_nz": 3245,
+          "ic": 0.02272667764261023,
+          "da_lag5m": 50.246457178065306,
+          "ic_lag5m": 0.028860097330933,
+          "pred_up_pct": 59.47611710323575,
+          "p_vs_50": 0.30859633712242823,
+          "p_vs_always_down": 0.49357460019067917,
+          "mcnemar_vs_E1": {
+            "a_only_right": 692,
+            "b_only_right": 690,
+            "net_gain_hrs": 2,
+            "p_value": 0.9785410989441159
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 697,
+            "b_only_right": 668,
+            "net_gain_hrs": 29,
+            "p_value": 0.44854377670037443
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.90909090909091,
+            "cum_ret_pct": -29.800947500211883,
+            "pf_hourly": 0.9552273394335838,
+            "sharpe": -1.2691742429348134,
+            "turnover": 1811.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.90909090909091,
+            "cum_ret_pct": -71.63676636929537,
+            "pf_hourly": 0.8270679343791716,
+            "sharpe": -5.277540887098083,
+            "turnover": 1811.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.90909090909091,
+            "cum_ret_pct": -95.3823466926051,
+            "pf_hourly": 0.6335675785196976,
+            "sharpe": -13.027511818417194,
+            "turnover": 1811.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.61538461538462,
+            "cum_ret_pct": -5.619049852405256,
+            "pf_hourly": 0.9703185160787215,
+            "sharpe": -0.3782373872235924,
+            "turnover": 774.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.61538461538462,
+            "cum_ret_pct": -35.91730985034168,
+            "pf_hourly": 0.8425103096839659,
+            "sharpe": -3.8904910908908,
+            "turnover": 774.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.61538461538462,
+            "cum_ret_pct": -70.47433655286545,
+            "pf_hourly": 0.6378301958115009,
+            "sharpe": -10.69158284114479,
+            "turnover": 774.0
+          }
+        }
+      }
+    },
+    "V2_D_film_514_full": {
+      "avg_da": 51.30930388273542,
+      "avg_ic": 0.0314023325512777,
+      "avg_da_lag5m": 51.90201638329214,
+      "avg_allin_0bps_pct": -13.088624167692085,
+      "avg_top20_da": 53.88740073485836,
+      "avg_top20_0bps_pct": -7.813181830298938,
+      "avg_top20_5bps_pct": -41.042094041932444,
+      "avg_top20_15bps_pct": -75.89017521845625,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.30890052356021,
+          "right": 1666,
+          "n_nz": 3247,
+          "ic": 0.04022744940643227,
+          "da_lag5m": 52.109639667385274,
+          "ic_lag5m": 0.056148469474558184,
+          "pred_up_pct": 52.26362796427472,
+          "p_vs_50": 0.14043249272904512,
+          "p_vs_always_down": 0.7654024672771089,
+          "mcnemar_vs_E1": {
+            "a_only_right": 638,
+            "b_only_right": 673,
+            "net_gain_hrs": -35,
+            "p_value": 0.3477211014321266
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 642,
+            "b_only_right": 650,
+            "net_gain_hrs": -8,
+            "p_value": 0.8456018893331306
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30890052356021,
+            "cum_ret_pct": -4.60367663780803,
+            "pf_hourly": 1.0002652911987164,
+            "sharpe": 0.007345728441275476,
+            "turnover": 2295.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30890052356021,
+            "cum_ret_pct": -69.73849651113984,
+            "pf_hourly": 0.8052278817714434,
+            "sharpe": -6.0219742551992566,
+            "turnover": 2295.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30890052356021,
+            "cum_ret_pct": -96.96534568903255,
+            "pf_hourly": 0.5468620399737784,
+            "sharpe": -17.534790249145622,
+            "turnover": 2295.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.15384615384615,
+            "cum_ret_pct": 2.419225169738981,
+            "pf_hourly": 1.0320286713838944,
+            "sharpe": 0.3849566197974431,
+            "turnover": 916.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.15384615384615,
+            "cum_ret_pct": -35.22512531642553,
+            "pf_hourly": 0.83888309563879,
+            "sharpe": -4.574150249603778,
+            "turnover": 916.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.15384615384615,
+            "cum_ret_pct": -74.10868983970116,
+            "pf_hourly": 0.5624893391177321,
+            "sharpe": -14.042076043068747,
+            "turnover": 916.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.30970724191063,
+          "right": 1665,
+          "n_nz": 3245,
+          "ic": 0.02257721569612314,
+          "da_lag5m": 51.69439309919901,
+          "ic_lag5m": 0.0386225319549715,
+          "pred_up_pct": 52.35747303543914,
+          "p_vs_50": 0.1403102476044375,
+          "p_vs_always_down": 0.25383584263216374,
+          "mcnemar_vs_E1": {
+            "a_only_right": 678,
+            "b_only_right": 663,
+            "net_gain_hrs": 15,
+            "p_value": 0.7022478149525095
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 656,
+            "b_only_right": 614,
+            "net_gain_hrs": 42,
+            "p_value": 0.24993301013851402
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30970724191063,
+            "cum_ret_pct": -21.573571697576142,
+            "pf_hourly": 0.9723784140434621,
+            "sharpe": -0.7761380530817572,
+            "turnover": 2147.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30970724191063,
+            "cum_ret_pct": -73.21007374997669,
+            "pf_hourly": 0.8189968382129459,
+            "sharpe": -5.535834306566488,
+            "turnover": 2147.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30970724191063,
+            "cum_ret_pct": -96.88407274650514,
+            "pf_hourly": 0.5957134051185697,
+            "sharpe": -14.7533788442673,
+            "turnover": 2147.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.62095531587057,
+            "cum_ret_pct": -18.045588830336857,
+            "pf_hourly": 0.883464979235517,
+            "sharpe": -1.4645374182659838,
+            "turnover": 866.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.62095531587057,
+            "cum_ret_pct": -46.859062767439355,
+            "pf_hourly": 0.7572796739550002,
+            "sharpe": -4.995173769743869,
+            "turnover": 866.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.62095531587057,
+            "cum_ret_pct": -77.67166059721136,
+            "pf_hourly": 0.5592805126092094,
+            "sharpe": -11.840698917541916,
+            "turnover": 866.0
+          }
+        }
+      }
+    },
+    "V2_E_film_7TF_lmean_full": {
+      "avg_da": 51.32487354689857,
+      "avg_ic": 0.019825872602952155,
+      "avg_da_lag5m": 51.94823184811953,
+      "avg_allin_0bps_pct": -21.659674957131582,
+      "avg_top20_da": 53.27237169610051,
+      "avg_top20_0bps_pct": -16.397892984842755,
+      "avg_top20_5bps_pct": -40.6277583931857,
+      "avg_top20_15bps_pct": -70.04806945609864,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 50.78534031413613,
+          "right": 1649,
+          "n_nz": 3247,
+          "ic": 0.026147133732869275,
+          "da_lag5m": 52.078842008007385,
+          "ic_lag5m": 0.04115570254499838,
+          "pred_up_pct": 60.794579611949494,
+          "p_vs_50": 0.3802379733282961,
+          "p_vs_always_down": 0.7788639382989757,
+          "mcnemar_vs_E1": {
+            "a_only_right": 685,
+            "b_only_right": 737,
+            "net_gain_hrs": -52,
+            "p_value": 0.17621124373081778
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 673,
+            "b_only_right": 698,
+            "net_gain_hrs": -25,
+            "p_value": 0.516886341622021
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.78534031413613,
+            "cum_ret_pct": -12.264953164865988,
+            "pf_hourly": 0.9844346443011924,
+            "sharpe": -0.4344367478723485,
+            "turnover": 1621.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.78534031413613,
+            "cum_ret_pct": -61.00450459781317,
+            "pf_hourly": 0.8443205098320254,
+            "sharpe": -4.700676583619539,
+            "turnover": 1621.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.78534031413613,
+            "cum_ret_pct": -92.31509201277268,
+            "pf_hourly": 0.638866710311784,
+            "sharpe": -12.934186525465186,
+            "turnover": 1621.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.46153846153846,
+            "cum_ret_pct": -15.655376684520917,
+            "pf_hourly": 0.880806513996347,
+            "sharpe": -1.469492694011978,
+            "turnover": 716.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.46153846153846,
+            "cum_ret_pct": -41.04900055532305,
+            "pf_hourly": 0.7599484115784441,
+            "sharpe": -4.836273292709624,
+            "turnover": 716.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.46153846153846,
+            "cum_ret_pct": -71.21773098990386,
+            "pf_hourly": 0.5706937906584749,
+            "sharpe": -11.314044109126325,
+            "turnover": 716.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.86440677966102,
+          "right": 1683,
+          "n_nz": 3245,
+          "ic": 0.013504611473035034,
+          "da_lag5m": 51.817621688231675,
+          "ic_lag5m": 0.027921052791063977,
+          "pred_up_pct": 63.20493066255778,
+          "p_vs_50": 0.03513957275908584,
+          "p_vs_always_down": 0.07338437502776549,
+          "mcnemar_vs_E1": {
+            "a_only_right": 703,
+            "b_only_right": 670,
+            "net_gain_hrs": 33,
+            "p_value": 0.3878127466086342
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 705,
+            "b_only_right": 645,
+            "net_gain_hrs": 60,
+            "p_value": 0.10828860964004955
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.864406779661024,
+            "cum_ret_pct": -31.054396749397174,
+            "pf_hourly": 0.952466178514016,
+            "sharpe": -1.3493668155917975,
+            "turnover": 1591.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.864406779661024,
+            "cum_ret_pct": -68.89360353060647,
+            "pf_hourly": 0.8386214672215183,
+            "sharpe": -4.88017905545793,
+            "turnover": 1591.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.864406779661024,
+            "cum_ret_pct": -93.68320165426182,
+            "pf_hourly": 0.6604538430695688,
+            "sharpe": -11.757409898102994,
+            "turnover": 1591.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.08320493066255,
+            "cum_ret_pct": -17.140409285164594,
+            "pf_hourly": 0.8852122916489766,
+            "sharpe": -1.4603513235129004,
+            "turnover": 652.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.08320493066255,
+            "cum_ret_pct": -40.20651623104836,
+            "pf_hourly": 0.7862515769959746,
+            "sharpe": -4.241974656299956,
+            "turnover": 652.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.08320493066255,
+            "cum_ret_pct": -68.87840792229343,
+            "pf_hourly": 0.6232415804541406,
+            "sharpe": -9.613067326061863,
+            "turnover": 652.0
+          }
+        }
+      }
+    },
+    "V2_F_corr_xattn_7TF_full": {
+      "avg_da": 51.64807813589218,
+      "avg_ic": 0.03829704370586792,
+      "avg_da_lag5m": 52.11759051105708,
+      "avg_allin_0bps_pct": -0.37183495096657637,
+      "avg_top20_da": 52.69729344729345,
+      "avg_top20_0bps_pct": -8.85168978114152,
+      "avg_top20_5bps_pct": -38.002313525122474,
+      "avg_top20_15bps_pct": -71.32977432581644,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.98644902987373,
+          "right": 1688,
+          "n_nz": 3247,
+          "ic": 0.04747925703607721,
+          "da_lag5m": 52.602402217431475,
+          "ic_lag5m": 0.0599929435637269,
+          "pred_up_pct": 58.8543270711426,
+          "p_vs_50": 0.02466951145526592,
+          "p_vs_always_down": 0.2842877043514487,
+          "mcnemar_vs_E1": {
+            "a_only_right": 671,
+            "b_only_right": 684,
+            "net_gain_hrs": -13,
+            "p_value": 0.7444413366975366
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 684,
+            "b_only_right": 670,
+            "net_gain_hrs": 14,
+            "p_value": 0.7238836926440343
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.986449029873725,
+            "cum_ret_pct": 12.79317912763771,
+            "pf_hourly": 1.0327239366664072,
+            "sharpe": 0.8916747755575152,
+            "turnover": 2037.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.986449029873725,
+            "cum_ret_pct": -59.28475071537982,
+            "pf_hourly": 0.8515305816444769,
+            "sharpe": -4.469168982128181,
+            "turnover": 2037.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.986449029873725,
+            "cum_ret_pct": -94.71097617960095,
+            "pf_hourly": 0.600533209367799,
+            "sharpe": -14.776336277433357,
+            "turnover": 2037.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.15384615384615,
+            "cum_ret_pct": -5.486093669890179,
+            "pf_hourly": 0.9596624457154621,
+            "sharpe": -0.49189554336668084,
+            "turnover": 758.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.15384615384615,
+            "cum_ret_pct": -35.311024092583985,
+            "pf_hourly": 0.8054718950322206,
+            "sharpe": -4.603465804820321,
+            "turnover": 758.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.15384615384615,
+            "cum_ret_pct": -69.71342746693215,
+            "pf_hourly": 0.5729836995452091,
+            "sharpe": -12.464224409201904,
+            "turnover": 758.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.30970724191063,
+          "right": 1665,
+          "n_nz": 3245,
+          "ic": 0.02911483037565864,
+          "da_lag5m": 51.63277880468269,
+          "ic_lag5m": 0.042673985544885,
+          "pred_up_pct": 63.08166409861325,
+          "p_vs_50": 0.1403102476044375,
+          "p_vs_always_down": 0.25383584263216374,
+          "mcnemar_vs_E1": {
+            "a_only_right": 727,
+            "b_only_right": 712,
+            "net_gain_hrs": 15,
+            "p_value": 0.7120963605218705
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 712,
+            "b_only_right": 670,
+            "net_gain_hrs": 42,
+            "p_value": 0.27007132014734403
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30970724191063,
+            "cum_ret_pct": -13.536849029570863,
+            "pf_hourly": 0.9877307459763675,
+            "sharpe": -0.3420811746548011,
+            "turnover": 1845.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30970724191063,
+            "cum_ret_pct": -65.64828795746155,
+            "pf_hourly": 0.8522989755737236,
+            "sharpe": -4.432741812868486,
+            "turnover": 1845.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.30970724191063,
+            "cum_ret_pct": -94.59273184515754,
+            "pf_hourly": 0.6471331930553123,
+            "sharpe": -12.373373397384242,
+            "turnover": 1845.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.24074074074075,
+            "cum_ret_pct": -12.217285892392859,
+            "pf_hourly": 0.9194274460124372,
+            "sharpe": -1.0505988066589962,
+            "turnover": 784.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.24074074074075,
+            "cum_ret_pct": -40.69360295766097,
+            "pf_hourly": 0.7943963535614801,
+            "sharpe": -4.640902854359733,
+            "turnover": 784.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.24074074074075,
+            "cum_ret_pct": -72.94612118470074,
+            "pf_hourly": 0.5949325784785702,
+            "sharpe": -11.595730159114197,
+            "turnover": 784.0
+          }
+        }
+      }
+    },
+    "V2_C_film_7TF_kronos_refit": {
+      "avg_da": 51.78682894676275,
+      "avg_ic": 0.04163412055179413,
+      "avg_da_lag5m": 52.59503487839669,
+      "avg_allin_0bps_pct": -5.895189649650073,
+      "avg_top20_da": 54.46153846153847,
+      "avg_top20_0bps_pct": 21.28007773165629,
+      "avg_top20_5bps_pct": -18.075870932319404,
+      "avg_top20_15bps_pct": -62.63795862051097,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.74006775485063,
+          "right": 1680,
+          "n_nz": 3247,
+          "ic": 0.052515447832415664,
+          "da_lag5m": 53.0335694487219,
+          "ic_lag5m": 0.06529551319844999,
+          "pred_up_pct": 56.82168155220203,
+          "p_vs_50": 0.049337688246816405,
+          "p_vs_always_down": 0.4295994089059214,
+          "mcnemar_vs_E1": {
+            "a_only_right": 639,
+            "b_only_right": 660,
+            "net_gain_hrs": -21,
+            "p_value": 0.578970594047184
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 647,
+            "b_only_right": 641,
+            "net_gain_hrs": 6,
+            "p_value": 0.8892046316687473
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.74006775485063,
+            "cum_ret_pct": 0.3382164133969523,
+            "pf_hourly": 1.009949987599337,
+            "sharpe": 0.2741818971633687,
+            "turnover": 1921.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.74006775485063,
+            "cum_ret_pct": -61.622502301830615,
+            "pf_hourly": 0.8422053189905702,
+            "sharpe": -4.774402352162618,
+            "turnover": 1921.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.74006775485063,
+            "cum_ret_pct": -94.4018763779403,
+            "pf_hourly": 0.6061292108448163,
+            "sharpe": -14.45121741281652,
+            "turnover": 1921.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.307692307692314,
+            "cum_ret_pct": 27.55788697327222,
+            "pf_hourly": 1.2644654808267835,
+            "sharpe": 3.0670652228837696,
+            "turnover": 794.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.307692307692314,
+            "cum_ret_pct": -14.241594109954347,
+            "pf_hourly": 1.0490413156128293,
+            "sharpe": -1.7511261366273734,
+            "turnover": 794.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.307692307692314,
+            "cum_ret_pct": -61.26056341473962,
+            "pf_hourly": 0.7287765999600028,
+            "sharpe": -11.057415838262036,
+            "turnover": 794.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.833590138674886,
+          "right": 1682,
+          "n_nz": 3245,
+          "ic": 0.030752793271172595,
+          "da_lag5m": 52.15650030807147,
+          "ic_lag5m": 0.042207120083566155,
+          "pred_up_pct": 60.64714946070878,
+          "p_vs_50": 0.038300324483591275,
+          "p_vs_always_down": 0.07920451091350086,
+          "mcnemar_vs_E1": {
+            "a_only_right": 687,
+            "b_only_right": 655,
+            "net_gain_hrs": 32,
+            "p_value": 0.39743604130382
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 676,
+            "b_only_right": 617,
+            "net_gain_hrs": 59,
+            "p_value": 0.10671287796285062
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.83359013867489,
+            "cum_ret_pct": -12.128595712697098,
+            "pf_hourly": 0.9902858883450761,
+            "sharpe": -0.2704924277568435,
+            "turnover": 1957.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.83359013867489,
+            "cum_ret_pct": -66.98742103649248,
+            "pf_hourly": 0.8471500819765904,
+            "sharpe": -4.612682958845613,
+            "turnover": 1957.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.83359013867489,
+            "cum_ret_pct": -95.35414956324884,
+            "pf_hourly": 0.6337512054086663,
+            "sharpe": -13.052015225021371,
+            "turnover": 1957.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.61538461538461,
+            "cum_ret_pct": 15.002268490040361,
+            "pf_hourly": 1.1199917433978028,
+            "sharpe": 1.4890135016913542,
+            "turnover": 774.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.61538461538461,
+            "cum_ret_pct": -21.910147754684463,
+            "pf_hourly": 0.9709065119138909,
+            "sharpe": -2.239846652441932,
+            "turnover": 774.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.61538461538461,
+            "cum_ret_pct": -64.01535382628232,
+            "pf_hourly": 0.7328775062010235,
+            "sharpe": -9.494548541449738,
+            "turnover": 774.0
+          }
+        }
+      }
+    },
+    "V2_D_film_514_full_refit": {
+      "avg_da": 51.50950765029994,
+      "avg_ic": 0.03231906363937659,
+      "avg_da_lag5m": 51.91739623722054,
+      "avg_allin_0bps_pct": -14.380983166768518,
+      "avg_top20_da": 53.886689581604834,
+      "avg_top20_0bps_pct": 7.1392708746829125,
+      "avg_top20_5bps_pct": -31.159914687502166,
+      "avg_top20_15bps_pct": -71.5935196127736,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.64767477671697,
+          "right": 1677,
+          "n_nz": 3247,
+          "ic": 0.04072647259393402,
+          "da_lag5m": 52.26362796427472,
+          "ic_lag5m": 0.05363938814764133,
+          "pred_up_pct": 52.23283030489683,
+          "p_vs_50": 0.06283754246131557,
+          "p_vs_always_down": 0.49362311505079093,
+          "mcnemar_vs_E1": {
+            "a_only_right": 629,
+            "b_only_right": 653,
+            "net_gain_hrs": -24,
+            "p_value": 0.5206502952212197
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 632,
+            "b_only_right": 629,
+            "net_gain_hrs": 3,
+            "p_value": 0.9550888323243213
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.64767477671697,
+            "cum_ret_pct": 0.2592626483382432,
+            "pf_hourly": 1.009791520723122,
+            "sharpe": 0.2698364211136998,
+            "turnover": 2229.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.64767477671697,
+            "cum_ret_pct": -67.12842545812713,
+            "pf_hourly": 0.8181243616364833,
+            "sharpe": -5.586672966782807,
+            "turnover": 2229.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.64767477671697,
+            "cum_ret_pct": -96.47826559773489,
+            "pf_hourly": 0.5615371113564303,
+            "sharpe": -16.77668192737057,
+            "turnover": 2229.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.07692307692308,
+            "cum_ret_pct": 10.785608130235369,
+            "pf_hourly": 1.1068748910423651,
+            "sharpe": 1.3354117051100378,
+            "turnover": 900.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.07692307692308,
+            "cum_ret_pct": -29.367983279878253,
+            "pf_hourly": 0.8992283229163522,
+            "sharpe": -4.015772413631405,
+            "turnover": 900.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 55.07692307692308,
+            "cum_ret_pct": -71.30937597407492,
+            "pf_hourly": 0.6009041522505708,
+            "sharpe": -14.206840903484073,
+            "turnover": 900.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.3713405238829,
+          "right": 1667,
+          "n_nz": 3245,
+          "ic": 0.023911654684819164,
+          "da_lag5m": 51.571164510166355,
+          "ic_lag5m": 0.03863997819320568,
+          "pred_up_pct": 54.453004622496145,
+          "p_vs_50": 0.12237870546348642,
+          "p_vs_always_down": 0.2257775889225403,
+          "mcnemar_vs_E1": {
+            "a_only_right": 665,
+            "b_only_right": 648,
+            "net_gain_hrs": 17,
+            "p_value": 0.6588255350694793
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 650,
+            "b_only_right": 606,
+            "net_gain_hrs": 44,
+            "p_value": 0.22499483523447866
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.37134052388289,
+            "cum_ret_pct": -29.02122898187528,
+            "pf_hourly": 0.9569263536953737,
+            "sharpe": -1.2199435244106829,
+            "turnover": 2103.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.37134052388289,
+            "cum_ret_pct": -75.2172985191743,
+            "pf_hourly": 0.8091954167261399,
+            "sharpe": -5.877894159394767,
+            "turnover": 2103.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.37134052388289,
+            "cum_ret_pct": -96.98827672977448,
+            "pf_hourly": 0.5944454644012658,
+            "sharpe": -14.87969375395899,
+            "turnover": 2103.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.69645608628659,
+            "cum_ret_pct": 3.492933619130456,
+            "pf_hourly": 1.036329589657124,
+            "sharpe": 0.452496812832552,
+            "turnover": 868.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.69645608628659,
+            "cum_ret_pct": -32.95184609512608,
+            "pf_hourly": 0.8921200753150936,
+            "sharpe": -3.2815136827815543,
+            "turnover": 868.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.69645608628659,
+            "cum_ret_pct": -71.8776632514723,
+            "pf_hourly": 0.6641278346858978,
+            "sharpe": -10.57280413213226,
+            "turnover": 868.0
+          }
+        }
+      }
+    },
+    "V2_ENS_kronos_only": {
+      "avg_da": 51.87931683293765,
+      "avg_ic": 0.03286813742449789,
+      "avg_da_lag5m": 52.163734816782394,
+      "avg_allin_0bps_pct": -15.143010447843595,
+      "avg_top20_da": 53.50373355458102,
+      "avg_top20_0bps_pct": -10.034804020660044,
+      "avg_top20_5bps_pct": -41.243189325248764,
+      "avg_top20_15bps_pct": -74.94764083727748,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.61687711733908,
+          "right": 1676,
+          "n_nz": 3247,
+          "ic": 0.040458808679523714,
+          "da_lag5m": 53.0335694487219,
+          "ic_lag5m": 0.058765477605969764,
+          "pred_up_pct": 56.267323683400065,
+          "p_vs_50": 0.06796595807839509,
+          "p_vs_always_down": 0.5160466997378321,
+          "mcnemar_vs_E1": {
+            "a_only_right": 613,
+            "b_only_right": 638,
+            "net_gain_hrs": -25,
+            "p_value": 0.4974377992168926
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 610,
+            "b_only_right": 608,
+            "net_gain_hrs": 2,
+            "p_value": 0.9771425764204142
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.61687711733908,
+            "cum_ret_pct": -4.371956646385411,
+            "pf_hourly": 1.0007378694948452,
+            "sharpe": 0.02042626673388539,
+            "turnover": 2175.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.61687711733908,
+            "cum_ret_pct": -67.7852333703783,
+            "pf_hourly": 0.8147620492056507,
+            "sharpe": -5.69968465407905,
+            "turnover": 2175.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.61687711733908,
+            "cum_ret_pct": -96.35603625958885,
+            "pf_hourly": 0.5638795508612456,
+            "sharpe": -16.663435830572485,
+            "turnover": 2175.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.15384615384615,
+            "cum_ret_pct": -8.9822561646693,
+            "pf_hourly": 0.9352620173115361,
+            "sharpe": -0.799856761117313,
+            "turnover": 834.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.15384615384615,
+            "cum_ret_pct": -40.02729121738731,
+            "pf_hourly": 0.7827247198117554,
+            "sharpe": -4.927357075178193,
+            "turnover": 834.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.15384615384615,
+            "cum_ret_pct": -73.97854842739031,
+            "pf_hourly": 0.5545263632794861,
+            "sharpe": -12.859067413074577,
+            "turnover": 834.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 52.14175654853621,
+          "right": 1692,
+          "n_nz": 3245,
+          "ic": 0.02527746616947206,
+          "da_lag5m": 51.29390018484289,
+          "ic_lag5m": 0.03669782055866991,
+          "pred_up_pct": 58.12018489984592,
+          "p_vs_50": 0.015399392926312943,
+          "p_vs_always_down": 0.035164448015793895,
+          "mcnemar_vs_E1": {
+            "a_only_right": 663,
+            "b_only_right": 621,
+            "net_gain_hrs": 42,
+            "p_value": 0.25253186397929483
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 663,
+            "b_only_right": 594,
+            "net_gain_hrs": 69,
+            "p_value": 0.055071907407058654
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 52.14175654853621,
+            "cum_ret_pct": -25.91406424930178,
+            "pf_hourly": 0.9635337046391595,
+            "sharpe": -1.0293077066331315,
+            "turnover": 1983.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 52.14175654853621,
+            "cum_ret_pct": -72.53238690938859,
+            "pf_hourly": 0.8226643942916622,
+            "sharpe": -5.421100040135465,
+            "turnover": 1983.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 52.14175654853621,
+            "cum_ret_pct": -96.23560105250905,
+            "pf_hourly": 0.6148690946965621,
+            "sharpe": -13.913979570771517,
+            "turnover": 1983.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.853620955315876,
+            "cum_ret_pct": -11.087351876650786,
+            "pf_hourly": 0.9287945592090922,
+            "sharpe": -0.9241368921564919,
+            "turnover": 870.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.853620955315876,
+            "cum_ret_pct": -42.45908743311022,
+            "pf_hourly": 0.7892446304916338,
+            "sharpe": -4.8826908303647905,
+            "turnover": 870.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 54.853620955315876,
+            "cum_ret_pct": -75.91673324716466,
+            "pf_hourly": 0.5704998389274217,
+            "sharpe": -12.540584389405042,
+            "turnover": 870.0
+          }
+        }
+      }
+    },
+    "V2_ENS_champion": {
+      "avg_da": 51.447902840740035,
+      "avg_ic": 0.028460239407248816,
+      "avg_da_lag5m": 52.22533962341844,
+      "avg_allin_0bps_pct": -16.918392418069363,
+      "avg_top20_da": 52.81024060685078,
+      "avg_top20_0bps_pct": -20.20175964239324,
+      "avg_top20_5bps_pct": -47.832455925552836,
+      "avg_top20_15bps_pct": -77.71659359720103,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.55528179858331,
+          "right": 1674,
+          "n_nz": 3247,
+          "ic": 0.03676275303822654,
+          "da_lag5m": 53.09516476747768,
+          "ic_lag5m": 0.05431967809747879,
+          "pred_up_pct": 57.252848783492446,
+          "p_vs_50": 0.07925590719471612,
+          "p_vs_always_down": 0.5624278619124927,
+          "mcnemar_vs_E1": {
+            "a_only_right": 640,
+            "b_only_right": 667,
+            "net_gain_hrs": -27,
+            "p_value": 0.47204577895170835
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 629,
+            "b_only_right": 629,
+            "net_gain_hrs": 0,
+            "p_value": 1.0
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.55528179858331,
+            "cum_ret_pct": -5.028096269988636,
+            "pf_hourly": 0.9994224670877822,
+            "sharpe": -0.01599822505765797,
+            "turnover": 2151.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.55528179858331,
+            "cum_ret_pct": -67.6200103559938,
+            "pf_hourly": 0.8153282587869339,
+            "sharpe": -5.67264749544928,
+            "turnover": 2151.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.55528179858331,
+            "cum_ret_pct": -96.24823944311925,
+            "pf_hourly": 0.5655536595167636,
+            "sharpe": -16.51473906018822,
+            "turnover": 2151.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.307692307692314,
+            "cum_ret_pct": -22.46076642939724,
+            "pf_hourly": 0.8212338529295481,
+            "sharpe": -2.2742807522132797,
+            "turnover": 862.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.307692307692314,
+            "cum_ret_pct": -49.62423269640335,
+            "pf_hourly": 0.6847123860053999,
+            "sharpe": -6.327749099104822,
+            "turnover": 862.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 52.307692307692314,
+            "cum_ret_pct": -78.75108971942778,
+            "pf_hourly": 0.4816587531142428,
+            "sharpe": -14.057941257869674,
+            "turnover": 862.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 51.34052388289676,
+          "right": 1666,
+          "n_nz": 3245,
+          "ic": 0.020157725776271087,
+          "da_lag5m": 51.35551447935921,
+          "ic_lag5m": 0.03474227492906473,
+          "pred_up_pct": 59.537750385208014,
+          "p_vs_50": 0.13110693608046353,
+          "p_vs_always_down": 0.23951713360835064,
+          "mcnemar_vs_E1": {
+            "a_only_right": 677,
+            "b_only_right": 661,
+            "net_gain_hrs": 16,
+            "p_value": 0.681766599119271
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 670,
+            "b_only_right": 627,
+            "net_gain_hrs": 43,
+            "p_value": 0.24351591206311723
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.34052388289676,
+            "cum_ret_pct": -28.80868856615009,
+            "pf_hourly": 0.9573752689210756,
+            "sharpe": -1.2069501800654419,
+            "turnover": 1963.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.34052388289676,
+            "cum_ret_pct": -73.33994879051406,
+            "pf_hourly": 0.8186189967090327,
+            "sharpe": -5.554577931821237,
+            "turnover": 1963.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.34052388289676,
+            "cum_ret_pct": -96.27225268475551,
+            "pf_hourly": 0.6123819287979143,
+            "sharpe": -13.96324703102516,
+            "turnover": 1963.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.312788906009246,
+            "cum_ret_pct": -17.942752855389244,
+            "pf_hourly": 0.8747764160515747,
+            "sharpe": -1.6140333193573122,
+            "turnover": 838.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.312788906009246,
+            "cum_ret_pct": -46.040679154702325,
+            "pf_hourly": 0.7470675175453263,
+            "sharpe": -5.337338587346148,
+            "turnover": 838.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.312788906009246,
+            "cum_ret_pct": -76.68209747497427,
+            "pf_hourly": 0.5480943888657581,
+            "sharpe": -12.532867269064111,
+            "turnover": 838.0
+          }
+        }
+      }
+    },
+    "V2_ENS_champion_plus_refit": {
+      "avg_da": 51.062808718062854,
+      "avg_ic": 0.031191319380200387,
+      "avg_da_lag5m": 52.02518804504314,
+      "avg_allin_0bps_pct": -25.020582742125104,
+      "avg_top20_da": 53.19485599146616,
+      "avg_top20_0bps_pct": -22.729586997244706,
+      "avg_top20_5bps_pct": -49.39850724651171,
+      "avg_top20_15bps_pct": -78.31276257943104,
+      "symbols": {
+        "BTCUSDT": {
+          "da": 51.18570988604866,
+          "right": 1662,
+          "n_nz": 3247,
+          "ic": 0.039261184516348094,
+          "da_lag5m": 52.47921157991993,
+          "ic_lag5m": 0.055900489468339316,
+          "pred_up_pct": 57.252848783492446,
+          "p_vs_50": 0.18227906240146577,
+          "p_vs_always_down": 0.8744780474426549,
+          "mcnemar_vs_E1": {
+            "a_only_right": 623,
+            "b_only_right": 662,
+            "net_gain_hrs": -39,
+            "p_value": 0.28911170381210033
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 617,
+            "b_only_right": 629,
+            "net_gain_hrs": -12,
+            "p_value": 0.7553391051313652
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.185709886048656,
+            "cum_ret_pct": -9.652886113787474,
+            "pf_hourly": 0.9899571129824528,
+            "sharpe": -0.27952227507031574,
+            "turnover": 2149.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.185709886048656,
+            "cum_ret_pct": -69.16878706416067,
+            "pf_hourly": 0.8082865798290977,
+            "sharpe": -5.925444065189384,
+            "turnover": 2149.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 51.185709886048656,
+            "cum_ret_pct": -96.42118194666706,
+            "pf_hourly": 0.5622760344090892,
+            "sharpe": -16.71823955802309,
+            "turnover": 2149.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.07692307692308,
+            "cum_ret_pct": -20.89990911805223,
+            "pf_hourly": 0.8396212574850686,
+            "sharpe": -2.115685431843757,
+            "turnover": 854.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.07692307692308,
+            "cum_ret_pct": -48.4025416405301,
+            "pf_hourly": 0.7055791907553918,
+            "sharpe": -6.188905432611457,
+            "turnover": 854.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.07692307692308,
+            "cum_ret_pct": -78.05941206098669,
+            "pf_hourly": 0.5033502790500702,
+            "sharpe": -13.971562341291738,
+            "turnover": 854.0
+          }
+        },
+        "ETHUSDT": {
+          "da": 50.939907550077045,
+          "right": 1653,
+          "n_nz": 3245,
+          "ic": 0.02312145424405268,
+          "da_lag5m": 51.571164510166355,
+          "ic_lag5m": 0.03834669076444404,
+          "pred_up_pct": 60.67796610169491,
+          "p_vs_50": 0.2922112624197271,
+          "p_vs_always_down": 0.47168210184262577,
+          "mcnemar_vs_E1": {
+            "a_only_right": 658,
+            "b_only_right": 655,
+            "net_gain_hrs": 3,
+            "p_value": 0.9559861107604675
+          },
+          "mcnemar_vs_E2": {
+            "a_only_right": 655,
+            "b_only_right": 625,
+            "net_gain_hrs": 30,
+            "p_value": 0.4176204154073148
+          },
+          "sim_allin_0bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.939907550077045,
+            "cum_ret_pct": -40.38827937046273,
+            "pf_hourly": 0.9304631674327746,
+            "sharpe": -1.9967233300371081,
+            "turnover": 1875.0
+          },
+          "sim_allin_5bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.939907550077045,
+            "cum_ret_pct": -76.6739651911199,
+            "pf_hourly": 0.8015721425221483,
+            "sharpe": -6.145213678209512,
+            "turnover": 1875.0
+          },
+          "sim_allin_15bps": {
+            "active_hrs": 3248,
+            "da_active_pct": 50.939907550077045,
+            "cum_ret_pct": -96.43848986290939,
+            "pf_hourly": 0.6093134515606293,
+            "sharpe": -14.153833428701418,
+            "turnover": 1875.0
+          },
+          "sim_top20_0bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.312788906009246,
+            "cum_ret_pct": -24.559264876437183,
+            "pf_hourly": 0.8316990010022212,
+            "sharpe": -2.223472763861359,
+            "turnover": 838.0
+          },
+          "sim_top20_5bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.312788906009246,
+            "cum_ret_pct": -50.39447285249332,
+            "pf_hourly": 0.7150451439124862,
+            "sharpe": -5.742693948041025,
+            "turnover": 838.0
+          },
+          "sim_top20_15bps": {
+            "active_hrs": 650,
+            "da_active_pct": 53.312788906009246,
+            "cum_ret_pct": -78.56611309787539,
+            "pf_hourly": 0.530056084392071,
+            "sharpe": -12.534085378743319,
+            "turnover": 838.0
+          }
+        }
+      }
+    }
+  }
+}

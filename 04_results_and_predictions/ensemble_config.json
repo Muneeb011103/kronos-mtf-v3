@@ -1,0 +1,62 @@
+{
+  "champion_name": "V3_ENS_small_plus_base",
+  "combination_rule": "equal_weight_probability_mean",
+  "decision_threshold": 0.5,
+  "frozen_pre_test": true,
+  "seeds_per_neural_member": [
+    42,
+    123,
+    2026,
+    777,
+    999
+  ],
+  "note_on_checkpoints": "PyTorch .pt checkpoints archived in 03_best_model_checkpoints/ are seed=42 snapshots saved by train_mtf_v3.py; test CSVs in 04_results_and_predictions/predictions/ are the full 5-seed ensemble averages.",
+  "members": [
+    {
+      "name": "V3_S_film_7TF_kronos_refit",
+      "weight": 0.25,
+      "backbone": "NeoQuasar/Kronos-small (24.7M, frozen)",
+      "arch": "KronosMTFv3GatedFiLM",
+      "trainable_params": 192545,
+      "inputs": "7 TFs (5m,15m,30m,1h,2h,4h,1d) + 28 s1stats"
+    },
+    {
+      "name": "V3_S_corr_xattn_7TF_full_refit",
+      "weight": 0.25,
+      "backbone": "NeoQuasar/Kronos-small (24.7M, frozen)",
+      "arch": "KronosMTFv3CorrTransformer",
+      "trainable_params": 279734,
+      "inputs": "7 TFs + 108 market + 28 s1stats + 28 greedy1"
+    },
+    {
+      "name": "V3_B_film_7TF_kronos_refit",
+      "weight": 0.25,
+      "backbone": "NeoQuasar/Kronos-base (102.3M, frozen)",
+      "arch": "KronosMTFv3GatedFiLM",
+      "trainable_params": 302305,
+      "inputs": "7 TFs + 28 s1stats"
+    },
+    {
+      "name": "V3_B_corr_xattn_7TF_full_refit",
+      "weight": 0.25,
+      "backbone": "NeoQuasar/Kronos-base (102.3M, frozen)",
+      "arch": "KronosMTFv3CorrTransformer",
+      "trainable_params": 425334,
+      "inputs": "7 TFs + 108 market + 28 s1stats + 28 greedy1"
+    }
+  ],
+  "single_member_max_trainable_params": 425334,
+  "sum_trainable_params_across_4_members": 1199918,
+  "also_included_standouts": [
+    {
+      "name": "V3_S_film_7TF_greedy_refit",
+      "role": "Best single neural model (52.22% AVG, 55.8% top-10%)",
+      "trainable_params": 193917
+    },
+    {
+      "name": "V3_B_logreg_7TF_refit",
+      "role": "Best linear model & highest single-model AUC (0.5294) / IC (+0.0469) (52.17% AVG)",
+      "trainable_params": 5825
+    }
+  ]
+}
