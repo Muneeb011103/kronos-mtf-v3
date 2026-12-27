@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use Kronos-MTF v3 in research or benchmarking, please cite this repository and the upstream Kronos paper (arXiv:2508.02739)."
+title: "Kronos-MTF v3: Causal Multi-Timeframe Foundation Model Upgrade for Crypto Forecasting"
+type: software
+authors:
+  - family-names: "ur Rehman"
+    given-names: "Muneeb"
+    alias: "Muneeb011103"
+repository-code: "https://github.com/Muneeb011103/kronos-mtf-v3"
+url: "https://github.com/Muneeb011103/kronos-mtf-v3"
+keywords:
+  - quantitative-finance
+  - time-series-forecasting
+  - foundation-models
+  - pytorch
+  - transformers
+  - hugging-face
+  - algorithmic-trading
+  - crypto-forecasting
+  - multi-timeframe
+  - model-training
+  - bitcoin
+  - ethereum
+references:
+  - type: article
+    title: "Kronos: A Foundation Model for the Language of Financial Markets"
+    authors:
+      - family-names: "Shi"
+        given-names: "Yu"
+      - family-names: "Fu"
+        given-names: "Zongliang"
+      - family-names: "Chen"
+        given-names: "Shuo"
+      - family-names: "Zhao"
+        given-names: "Bohan"
+      - family-names: "Xu"
+        given-names: "Wei"
+      - family-names: "Zhang"
+        given-names: "Changshui"
+      - family-names: "Li"
+        given-names: "Jian"
+    year: 2025
+    identifiers:
+      - type: other
+        value: "arXiv:2508.02739"

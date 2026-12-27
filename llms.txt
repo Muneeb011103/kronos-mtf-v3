@@ -1,0 +1,33 @@
+# Kronos-MTF v3
+
+> Causal multi-timeframe AI model training upgrade built on top of the open-source Kronos financial foundation model (Shi et al., 2025, arXiv:2508.02739, github.com/shiyu-coder/Kronos).
+
+## Summary
+Kronos-MTF v3 fixes 5 upstream software bugs in Kronos, keeps both Kronos-small (24.7M) and Kronos-base (102.3M, largest open-source Kronos) frozen, and trains lightweight parameter-efficient specialist heads (GatedFiLM, CorrTransformer, and L2-regularized linear probe; 5,825 to 425,334 trainable params each) across 7 strictly causal closed timeframes (5m, 15m, 30m, 1h, 2h, 4h, 1d) plus 108 market/order-flow/cross-asset features.
+
+## Audited Benchmark Results (Untouched Test Set: Aug 6 – Dec 19, 2026)
+- Assets: BTCUSDT (3,247 moving hours) + ETHUSDT (3,245 moving hours) = 6,492 total moving hours (5m execution lag: 6,493)
+- Leakage guarantee: All splits start July 1, 2024 (after Kronos's June 2024 pretraining cutoff). Strict bar_end_utc <= forecast_time_utc alignment verified with 10x future-spike tests (0.0 diff).
+- Old v1 (4-TF, Huber regression): 49.51% (5m-lag 49.36%, RankIC -0.0030)
+- Original Kronos-small [E1, 5m, bs=64]: 51.62% (5m-lag 50.76%, RankIC +0.0198)
+- Bug-fixed Kronos-small [E2, 5m, bs=32]: 50.79% (5m-lag 50.56%, RankIC +0.0274)
+- V3 Linear Base (5,825 params): 52.17% (5m-lag 52.69%, RankIC +0.0469, AUC 0.5294)
+- V3 Small FiLM + greedy1 (193,917 params): 52.22% (5m-lag 52.69%, RankIC +0.0466)
+- V3 Champion Blend (equal 25% x 4 heads: 2x FiLM + 2x CorrXAttn, small + base): 52.46% (5m-lag 53.12%, RankIC +0.0450, p = 0.000075 vs coin flip)
+- Paired McNemar significance: vs E5 (+192 hrs, p=0.000539), vs E2 (+109 hrs, p=0.0315), vs E1 at 5m-lag (+153 hrs, p=0.00285). Note: vs E1 0-delay alone (+55 hrs, p=0.2893).
+- Honest fee note: Top-10% confidence gross returns (+3.06 to +4.19 bps/hr) remain below 10-30 bps round-trip retail taker fees.
+
+## Key Engineering Contributions
+1. Fixed 5 upstream Kronos bugs (CSV normalization leak, inverted padding mask PR #428, top_k/top_p and 1-window crashes, encode-once 5.5x-5.6x faster tokenization).
+2. Replaced Huber regression with BCE binary direction loss (+1.16 pp 4-fold purged CV gain on identical frozen vectors).
+3. Added causal 7-timeframe alignment, 108 order-flow/volatility/BTC-ETH features, s1stats confidence features, and greedy1 next-candle predictions.
+4. Fixed 4 training bugs in v3 (AdamW param groups with wd=0 on norms/biases/scalars, EMA 0.995, 2-epoch LinearLR warmup, train-only pos_weight and per-asset skip bias).
+
+## Key Files
+- README.md: Full scoreboard, methodology, charts, and reproduction steps
+- 01_docs_and_viva_guide/FINAL_VIVA_AND_ARCHITECTURE_GUIDE.md: Complete audited technical guide
+- 01_docs_and_viva_guide/ARCHITECTURE_AND_CODE_CHANGES.md: Side-by-side V1->V2->V3 diffs
+- 03_best_model_checkpoints/: Saved PyTorch checkpoints for champion members, greedy1 model, and linear probe
+- 04_results_and_predictions/: Exact CV/test JSON metrics and BTC/ETH prediction CSVs
+- 05_source_code/: Corrected Kronos wrapper, V1/V2/V3 architectures, training, and leakage tests
+- 06_repro_and_verify/verify_package.py: Verification script

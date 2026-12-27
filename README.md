@@ -1,16 +1,27 @@
+<div align="center">
+
+![Kronos-MTF v3 — Causal Multi-Timeframe Financial Foundation Model](assets/kronos_hero.jpg)
+
 # Kronos-MTF v3
 
-**Causal Multi-Timeframe Foundation Model Upgrade for Crypto Forecasting**
-
-![Kronos-MTF v3 Architecture and Audited Scoreboard](assets/kronos_v3_architecture.png)
+**Causal Multi-Timeframe AI Model Training Upgrade for Crypto Forecasting**
 
 [![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/)
+[![Transformers](https://img.shields.io/badge/-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers)
 [![Base Paper](https://img.shields.io/badge/arXiv-2508.02739-B31B1B?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2508.02739)
 [![Upstream Repo](https://img.shields.io/badge/Upstream-shiyu--coder%2FKronos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shiyu-coder/Kronos)
 [![Python](https://img.shields.io/badge/-Python%203.11+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
+</div>
+
 > Built on top of **Kronos: A Foundation Model for the Language of Financial Markets** (`arXiv:2508.02739`) by **Yu Shi, Zongliang Fu, Shuo Chen, Bohan Zhao, Wei Xu, Changshui Zhang, and Jian Li** (Tsinghua University) — pretrained on 12B+ K-line records across 45 global exchanges.
+
+---
+
+## System Architecture & Audited Scoreboard
+
+![Kronos-MTF v3 Architecture and Audited Scoreboard](assets/kronos_v3_architecture.png)
 
 ---
 
